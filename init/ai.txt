@@ -36,19 +36,25 @@ supportsStrictMode：工具定义里能否带 "strict": true（严格 JSON Schem
   name: "@deepseek-ai/dsh-llm-pi-ai"
   config:
     providers:
-      huawei:
-        apiKeyEnv: HUAWEI_API_KEY
-        # 需要打入直连补丁
-        baseURL: http://113.46.219.251:8080/v1
+      hw:
+        apiKeyEnv: HW_API_KEY
+        baseURL: https://113.46.219.251/v1
         api: openai-completions
         compat: { thinkingFormat: deepseek, supportsReasoningEffort: true, supportsStore: false, supportsDeveloperRole: true, supportsStrictMode: true, requiresReasoningContentOnAssistantMessages: false, maxTokensField: max_tokens }
         models:
-          - id: GLM-5.3
+          - id: DeepSeek-V4.1-Flash-1017
+            contextWindow: 1000000
+            maxTokens: 393216
+            reasoningEfforts: {off: null, low: low, high: high, max: max}
+          - id: GLM-5.4
             contextWindow: 1000000
             maxTokens: 131072
-            reasoningEfforts: {off: null, low: low, high: high, max: max}
-            compat: { thinkingFormat: zai }
-          - id: DeepSeek-V4.1-Flash-1017
+            reasoningEfforts: {low: low, high: high, max: max}
+          - id: GLM-5.3
+            contextWindow: 1000000
+            reasoningEfforts: {low: low, high: high, max: max}
+            maxTokens: 131072
+          - id: DeepSeek-V4-Pro
             contextWindow: 1000000
             maxTokens: 393216
             reasoningEfforts: {off: null, low: low, high: high, max: max}
@@ -57,6 +63,7 @@ supportsStrictMode：工具定义里能否带 "strict": true（严格 JSON Schem
           maxRetries: 5
           retryableCodes:
             - EMPTY_RESPONSE
+            - INVALID_TOOL_ARGUMENTS
             - RATE_LIMIT
             - SERVER
             - TIMEOUT
