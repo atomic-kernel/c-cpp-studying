@@ -90,6 +90,26 @@ supportsStrictMode：工具定义里能否带 "strict": true（严格 JSON Schem
             - TIMEOUT
             - TRANSPORT
             - STREAM_CLOSED
+      myds:
+        apiKeyEnv: MYDS_API_KEY
+        baseURL: https://api.deepseek.com
+        api: openai-completions
+        models:
+          - id: deepseek-flash
+            contextWindow: 1048576
+            maxTokens: 393216
+            reasoningEfforts: {off: null, low: low, high: high, max: max}
+        retryPolicy:
+          mode: normal
+          maxRetries: 5
+          retryableCodes:
+            - EMPTY_RESPONSE
+            - INVALID_TOOL_ARGUMENTS
+            - RATE_LIMIT
+            - SERVER
+            - TIMEOUT
+            - TRANSPORT
+            - STREAM_CLOSED
 - insert:
     - id: my-preset-patch-standard
       name: '@deepseek-harness-tui/dsh-tui/preset-patch'
