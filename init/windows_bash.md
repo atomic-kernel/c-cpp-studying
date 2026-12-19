@@ -8,9 +8,8 @@ export MSYSTEM=UCRT64
 
 AGENTS.md
 
-# 本地执行约定（Windows + MSYS2 bash）
 
-本项目的 shell 工具已直接指向 MSYS2 的 bash，**不再经过 PowerShell**：
+本harness的 shell 工具已直接指向 MSYS2 的 bash，**不再经过 PowerShell**：
 
 ```
 .opencode/opencode.json  →  "shell": "F:\\msys2\\usr\\bin\\bash.exe"
