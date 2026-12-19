@@ -4,3 +4,16 @@
 export CHERE_INVOKING=1 # 不触发 cd /home/ig
 export MSYSTEM=UCRT64
 . /etc/profile
+
+
+AGENTS.md
+
+# 本地执行约定（Windows + MSYS2 bash）
+
+本项目的 shell 工具已直接指向 MSYS2 的 bash，**不再经过 PowerShell**：
+
+```
+.opencode/opencode.json  →  "shell": "F:\\msys2\\usr\\bin\\bash.exe"
+```
+
+所以写的命令**一律用 bash 语法**。
