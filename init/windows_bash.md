@@ -19,3 +19,11 @@ AGENTS.md
 ```
 本harness的 shell 工具已直接指向 MSYS2 的 bash，**不再经过 PowerShell**，写命令**一律用 bash 语法**
 ```
+`C:\Users\xxx\AppData\Roaming\npm\node_modules\@deepseek-ai\dsh\node_modules\@deepseek-ai\dsh-tool-pwsh\lib\index.js`
+pwshDescription
+
+ctx.systemPrompt.section({
+		name: "tool:pwsh",
+
+    <img width="3708" height="1398" alt="image" src="https://github.com/user-attachments/assets/a9d4f0f6-a139-49b3-afe4-2490e7de7168" />
+
