@@ -12,7 +12,7 @@ echo 'Server = https://mirrors.tuna.tsinghua.edu.cn/msys2/mingw/$repo/' >> /etc/
 # 更新软件包
 pacman -Syu
 #依赖
-pacman -S --needed ucrt64/mingw-w64-ucrt-x86_64-clang ucrt64/mingw-w64-ucrt-x86_64-gcc vim git openssh tar gzip bzip2 xz cpio file wget curl diffutils patch make gdb zip unzip sshpass
+pacman -S --needed ucrt64/mingw-w64-ucrt-x86_64-clang ucrt64/mingw-w64-ucrt-x86_64-gcc vim git openssh tar gzip bzip2 xz cpio file wget curl diffutils patch make gdb zip unzip sshpass openbsd-netcat
 
 cat >> /usr/share/vim/vim92/defaults.vim <<EOF
 set mouse-=a
