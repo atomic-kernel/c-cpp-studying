@@ -25,5 +25,6 @@ pwshDescription
 ctx.systemPrompt.section({
 		name: "tool:pwsh",
 
-    <img width="3708" height="1398" alt="image" src="https://github.com/user-attachments/assets/a9d4f0f6-a139-49b3-afe4-2490e7de7168" />
+<img width="3708" height="1398" alt="image" src="https://github.com/user-attachments/assets/382d6b40-79a9-4b3d-ab34-ca5579966c00" />
+
 
