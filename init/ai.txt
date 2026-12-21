@@ -6,7 +6,7 @@ curl -fsSL https://opencode.ai/install | bash
 apt --no-install-recommends install npm cmake
 # 安装/更新
 npm config set registry https://repo.huaweicloud.com/repository/npm/
-npm install -g --allow-scripts=pnpm,@deepseek-ai/dsh-subprocess-local,koffi,node-pty,@google/genai,protobufjs @deepseek-ai/dsh@latest pnpm@latest
+npm install -g --allow-scripts=pnpm,@deepseek-ai/dsh-subprocess-local,koffi,node-pty,@google/genai,protobufjs @deepseek-ai/dsh@latest pnpm@latest tsx@latest typescript@latest
 dsh plugin --profile dsh-tui add @deepseek-harness-tui/dsh-tui@latest
 # 启动
 dsh --profile dsh-tui
