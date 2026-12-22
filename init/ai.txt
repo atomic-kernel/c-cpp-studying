@@ -157,6 +157,23 @@ supportsStrictMode：工具定义里能否带 "strict": true（严格 JSON Schem
             waitTimeoutMs: 120000
             maxWaitTimeoutMs: 120000
 ```
+"/c/Users/${USER}/AppData/Roaming/npm/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-web-app/presets/standard.patch.yml"
+```yaml
+          - id: tool-jobs
+            name: '@deepseek-ai/dsh-tool-jobs'
+            config:
+              waitTimeoutMs: 120000
+              maxWaitTimeoutMs: 120000
+
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+                config:
+                  headroomTokens: 0
+                  maxTokens: 131072
+                  thresholdRatio: 0.88
+                  retainRatio: 0.1
+```
 
 ~/.dsh/AGENTS.md
 /c/Users/${USER}/.dsh/AGENTS.md
