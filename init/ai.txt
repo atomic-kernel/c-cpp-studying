@@ -120,6 +120,7 @@ supportsStrictMode：工具定义里能否带 "strict": true（严格 JSON Schem
 ```
 
 ~/.dsh/profiles/dsh-tui/cordis.patch.yml
+/c/Users/${USER}/.dsh/profiles/dsh-tui/cordis.patch.yml
 ```yaml
 - insert:
     - id: my-preset-patch-standard
