@@ -132,6 +132,10 @@ supportsStrictMode：工具定义里能否带 "strict": true（严格 JSON Schem
     # 上限 120 秒：超过就从前台转入后台（模型随后开始 120 秒一轮的轮询）。
     timeoutMs: 120000
     maxTimeoutMs: 120000
+- id: pwsh-sandbox
+  config:
+    timeoutMs: 120000
+    maxTimeoutMs: 120000
 ```
 
 ~/.dsh/profiles/dsh-tui/cordis.patch.yml
