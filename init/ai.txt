@@ -136,6 +136,14 @@ supportsStrictMode：工具定义里能否带 "strict": true（严格 JSON Schem
   config:
     timeoutMs: 120000
     maxTimeoutMs: 120000
+- id: cua-windows
+  name: "@deepseek-ai/dsh-cua-windows"
+  config:
+    agentPreset: ptc
+    offerSkill: false
+    # typeText/paste/scroll 的输入空隙检查：安静时长设为允许的最小值 1 毫秒（删除下面三行即可恢复默认 500 毫秒）
+    inputGap:
+      useSystemInput: { quietForMs: 1, maxWaitMs: 1000, events: all }
 ```
 
 ~/.dsh/profiles/dsh-tui/cordis.patch.yml
