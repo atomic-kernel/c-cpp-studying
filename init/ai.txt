@@ -13,7 +13,9 @@ dsh --profile dsh-tui
 # 配置模型
 /provider
 
-~/.dsh/profiles/dsh-tui/cordis.patch.yml
+
+~/.dsh/cordis.patch.yml
+/c/Users/${USER}/.dsh/cordis.patch.yml
 ```yaml
      reasoningEfforts: { off: , low: low, medium: medium, high: high, max: max }
 deepseek厂商:
@@ -110,6 +112,15 @@ supportsStrictMode：工具定义里能否带 "strict": true（严格 JSON Schem
             - TIMEOUT
             - TRANSPORT
             - STREAM_CLOSED
+- id: bash-sandbox
+  config:
+    # 上限 120 秒：超过就从前台转入后台（模型随后开始 120 秒一轮的轮询）。
+    timeoutMs: 120000
+    maxTimeoutMs: 120000
+```
+
+~/.dsh/profiles/dsh-tui/cordis.patch.yml
+```yaml
 - insert:
     - id: my-preset-patch-standard
       name: '@deepseek-harness-tui/dsh-tui/preset-patch'
@@ -125,12 +136,8 @@ supportsStrictMode：工具定义里能否带 "strict": true（严格 JSON Schem
           tool-jobs:
             waitTimeoutMs: 120000
             maxWaitTimeoutMs: 120000
-- id: bash-sandbox
-  config:
-    # 上限 120 秒：超过就从前台转入后台（模型随后开始 120 秒一轮的轮询）。
-    timeoutMs: 120000
-    maxTimeoutMs: 120000
 ```
+
 ~/.dsh/AGENTS.md
 ```md
 所有使用内置bash/shell/command工具执行的命令，timeout参数**严禁**设置超过120s；长任务至少每120s必须检查一次任务状态，**严禁**在有尚未结束的后台job/任务的情况下结束回合
