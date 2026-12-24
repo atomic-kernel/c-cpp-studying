@@ -27,7 +27,7 @@ Pin-Priority: 1
 EOF
 apt update
 
-clang_version="24"
+clang_version="23"
 gcc_version="17"
 
 # 常用操作
