@@ -27,8 +27,8 @@ Pin-Priority: 1
 EOF
 apt update
 
-clang_version="23"
-gcc_version="16"
+clang_version="24"
+gcc_version="17"
 
 # 常用操作
 apt --no-install-recommends -y install sudo git git-lfs file openssh-client wget curl ca-certificates vim tar gzip xz-utils bzip2 lzma rpm2cpio cpio apt-file dpkg-dev iputils-ping bind9-dnsutils make diffutils patch gdb gdb-multiarch nano xxd bsdextrautils zip unzip iproute2 net-tools patchelf gawk sshpass ninja-build autoconf automake cmake git-email libmailtools-perl libauthen-sasl-perl e2fsprogs tmux device-tree-compiler 7zip less fdisk gdisk parted screen python3-docx pandoc python3-openpyxl python3-xlrd python3-xlsxwriter python3-pandas python3-pip python3-zstandard fq jq zstd node-typescript
