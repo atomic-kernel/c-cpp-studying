@@ -184,7 +184,7 @@ sed -i 's/const thresholdTokens = Math.floor(Math.min(contextWindow \* policy.th
 
 cat > "$home"/.dsh/AGENTS.md << EOF
 所有使用内置bash/shell/command工具执行的命令，timeout参数**严禁**设置超过120s；长任务至少每120s必须检查一次任务状态，**严禁**在有尚未结束的后台job/任务的情况下结束回合
-未经允许**严禁**修改全局配置（如`~/.bashrc`/`sysctl`等）或安装全局软件（如使用`apt/pip/npm`等）；若遇任何环境类问题，如遇工具报错/缺失，请反馈人类
+未经允许**严禁**修改全局配置（如\`~/.bashrc\`/\`sysctl\`等）或安装全局软件（如使用\`apt/pip/npm\`等）；若遇任何环境类问题，如遇工具报错/缺失，请反馈人类
 EOF
 ````
 
