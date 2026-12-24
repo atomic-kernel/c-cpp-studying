@@ -155,7 +155,7 @@ cat > "$home"/.dsh/cordis.patch.yml << EOF
     maxTimeoutMs: 120000
 EOF
 
-cat << EOF
+cat << EOF | patch "$dsh_dir"/dsh-web-app/presets/standard.patch.yml
 @@ -32,6 +32,9 @@
                sampleOverCapGlobResults: false
            - id: tool-jobs
@@ -178,7 +178,7 @@ cat << EOF
                - id: command-compact
                  name: '@deepseek-ai/dsh-command-compact'
                - id: tool-result-pruner
-EOF | patch "$dsh_dir"/dsh-web-app/presets/standard.patch.yml
+EOF
 
 sed -i 's/const thresholdTokens = Math.floor(Math.min(contextWindow \* policy.thresholdRatio, pressureBudgetTokens));/const thresholdTokens = Math.floor(contextWindow * policy.thresholdRatio);/g' "$dsh_dir/dsh-compaction-basic/lib/index.js"
 
