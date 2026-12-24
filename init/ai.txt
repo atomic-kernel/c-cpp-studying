@@ -160,7 +160,7 @@ cat << EOF | patch "$dsh_dir"/dsh-web-app/presets/standard.patch.yml
                sampleOverCapGlobResults: false
            - id: tool-jobs
              name: '@deepseek-ai/dsh-tool-jobs'
-+           config:
++            config:
 +              waitTimeoutMs: 120000
 +              maxWaitTimeoutMs: 120000
            - id: tool-schedule
@@ -170,7 +170,7 @@ cat << EOF | patch "$dsh_dir"/dsh-web-app/presets/standard.patch.yml
              config:
                - id: compaction-basic
                  name: '@deepseek-ai/dsh-compaction-basic'
-+               config:
++                config:
 +                  headroomTokens: 0
 +                  maxTokens: 131072
 +                  thresholdRatio: 0.88
