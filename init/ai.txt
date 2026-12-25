@@ -35,7 +35,7 @@ home="$HOME"
 dsh_dir="$(realpath "$(dirname "$(type -P dsh)")/../lib/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/")"
 if [ -n "$MSYSTEM" ]; then
      home="/c/Users/${USER}"
-     dsh_dir="/c/Users/${USER}/AppData/Roaming/npm/node_modules/@deepseek-ai"
+     dsh_dir="/c/Users/${USER}/AppData/Roaming/npm/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/"
 fi
 
 cat > "$home"/.dsh/cordis.patch.yml << EOF
