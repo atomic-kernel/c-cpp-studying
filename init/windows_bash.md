@@ -8,7 +8,7 @@ dsh:
     pwshPath: 'C:\Users\ig\.dsh\profiles\dsh-tui\bash_patch.exe'
 ```
 +bash包装器
-4. setx BASH_ENV=/home/ig/.bashenv
+4. setx BASH_ENV '~/.bashenv'
 ```
 export CHERE_INVOKING=1 # 不触发 cd /home/ig
 export MSYSTEM=UCRT64
