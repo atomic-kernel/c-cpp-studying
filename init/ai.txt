@@ -156,16 +156,13 @@ cat > "$home"/.dsh/cordis.patch.yml << EOF
 EOF
 
 cat << EOF | patch "$dsh_dir"/dsh-web-app/presets/standard.patch.yml
-@@ -32,6 +32,9 @@
+@@ -32,3 +32,6 @@
                sampleOverCapGlobResults: false
            - id: tool-jobs
              name: '@deepseek-ai/dsh-tool-jobs'
 +            config:
 +              waitTimeoutMs: 120000
 +              maxWaitTimeoutMs: 120000
-           - id: tool-schedule
-             name: '@deepseek-ai/dsh-tool-schedule'
-           - id: skill-filesystem
 @@ -75,6 +78,11 @@
              config:
                - id: compaction-basic
