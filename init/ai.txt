@@ -156,8 +156,7 @@ cat > "$home"/.dsh/cordis.patch.yml << EOF
 EOF
 
 cat << EOF | patch "$dsh_dir"/dsh-web-app/presets/standard.patch.yml
-@@ -32,3 +32,6 @@
-               sampleOverCapGlobResults: false
+@@ -32,2 +32,5 @@
            - id: tool-jobs
              name: '@deepseek-ai/dsh-tool-jobs'
 +            config:
