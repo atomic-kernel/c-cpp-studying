@@ -184,6 +184,97 @@ cat > "$home"/.dsh/AGENTS.md << EOF
 所有使用内置bash/shell/command工具执行的命令，timeout参数**严禁**设置超过120s；长任务至少每120s必须检查一次任务状态，**严禁**在有尚未结束的后台job/任务的情况下结束回合
 未经允许**严禁**修改全局配置（如\`~/.bashrc\`/\`sysctl\`等）或安装全局软件（如使用\`apt/pip/npm\`等）；若遇任何环境类问题，如遇工具报错/缺失，请反馈人类
 EOF
+
+rm -rf "$dsh_dir"/*/skills/
+````
+
+mypreset
+agent-instructions: AGENTS.md注入
+time-context：时间上下文注入
+tool-fs：文件读写
+tool-fs-search：文件搜索 glob
+tool-schedule：定时器
+skill-filesystem：查找/搜索skills
+tool-skill：加载skills
+progress-updates：纯提示词
+tool-cordis：插件开发
+present：交付
+tool-plugin-manager：agent管理插件，web不影响
+````yaml
+- insert:
+    - id: preset-standard
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: standard
+        order: 3
+        availability: legacy
+        plugins:
+          - id: agent-instructions
+            name: '@deepseek-ai/dsh-agent-instructions'
+            config:
+              maxBytes: 65536
+          - id: time-context
+            name: '@deepseek-ai/dsh-time-context'
+          - id: tool-bash
+            name: '@deepseek-ai/dsh-tool-bash'
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: tool-jobs
+            name: '@deepseek-ai/dsh-tool-jobs'
+            config:
+              waitTimeoutMs: 120000
+              maxWaitTimeoutMs: 120000
+          - id: tool-cua
+            name: '@deepseek-ai/dsh-tool-cua'
+            config:
+              exposedTool: cua_run_code
+          - id: tool-schedule
+            name: '@deepseek-ai/dsh-tool-schedule'
+          - id: skill-filesystem
+            name: '@deepseek-ai/dsh-skill-filesystem'
+            config:
+              customSkillDirs:
+                - !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('@deepseek-ai/dsh-agent-preset/package.json')), 'skills')
+          - id: tool-skill
+            name: '@deepseek-ai/dsh-tool-skill'
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+              toolResultPruner: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+                config:
+                  headroomTokens: 0
+                  maxTokens: 131072
+                  thresholdRatio: 0.88
+                  retainRatio: 0.1
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
+              - id: tool-result-pruner
+                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+                config:
+                  thresholdChars: 8192
+                  headChars: 4096
+                  tailChars: 1024
+          - id: tool-subagent-control
+            name: '@deepseek-ai/dsh-tool-subagent-control'
+            config:
+              interrupt: false
+          - id: tool-subagent
+            name: '@deepseek-ai/dsh-tool-subagent'
+            config:
+              provider: spawn
+              toolName: subagent
+              modelSelection: true
+              modelDiscovery: true
+          - id: tool-subagent-fork
+            name: '@deepseek-ai/dsh-tool-subagent'
+            config:
+              provider: fork
+              toolName: subagent_fork
 ````
 
 
