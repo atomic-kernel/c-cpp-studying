@@ -183,8 +183,8 @@ sed -i 's/const thresholdTokens = Math.floor(Math.min(contextWindow \* policy.th
 
 cat > "$home"/.dsh/AGENTS.md << EOF
 - 长任务至少每15min由agent检查一次状态：
-1. bash/job_output工具的timeout参数不得设置超过15min
-2. 存在后台job尚未结算时，必须搭配<=15min的唤醒定时器才能结束回合
+1. bash/job_output等工具的timeout参数不得设置超过15min
+2. 存在后台job尚未结算时，必须额外启动<=15min唤醒定时器才能结束回合
 3. 建议由子agent持续监控长任务状态，任务由子agent监控时，自身允许结束回合
 - 未经允许严禁进行全局修改，如：
 1. 修改全局配置，如\`~/.bashrc\`/\`sysctl\`等
