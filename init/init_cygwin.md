@@ -15,6 +15,7 @@ F:\xiazai\setup-x86_64.exe -q -B -n -O -s https://mirrors.tuna.tsinghua.edu.cn/s
 pip3 install python-docx openpyxl XlsxWriter python-pptx -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation
 
 cat > /etc/vimrc.local << EOF
+source \$VIMRUNTIME/defaults.vim
 let g:skip_defaults_vim = 1
 set mouse-=a
 "set expandtab
