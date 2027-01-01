@@ -20,6 +20,7 @@ pacman -S --needed --noconfirm \
 pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple python-docx openpyxl xlrd xlsxwriter
 export CXXFLAGS="-D_GNU_SOURCE -O3"
 pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation numpy
+pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple versioneer
 pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation pandas
 # pptx装不了
   
