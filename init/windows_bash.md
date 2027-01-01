@@ -15,6 +15,8 @@ export MSYSTEM=UCRT64
 # export MSYSTEM=MSYS
 export MSYS2_PATH_TYPE=inherit
 . /etc/profile
+. ~/.bash_profile
+. ~/.bashrc
 ```
 ```
 export CHERE_INVOKING=1
