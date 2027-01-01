@@ -3,6 +3,7 @@
 # -q ：命令行安装
 # -B : 不查管理员
 # --no-write-registry：不安装注册表：影响后续gui管理
+# -O : 只用 -s 的镜像列表
 
 F:\xiazai\setup-x86_64.exe -q -B -n -O -s https://mirrors.tuna.tsinghua.edu.cn/sourceware/cygwin/ -R F:\cygwin -l F:\cygwin\setup-cache -P wget,curl,rpm,cpio,ping,bind-utils,make,patch,nano,zip,unzip,sshpass,ninja,autoconf,automake,cmake,git-email,perl-MailTools,perl-Authen-SASL,e2fsprogs,p7zip,screen,python3-xlrd,python3-zstandard,python3-pandas,jq
 
