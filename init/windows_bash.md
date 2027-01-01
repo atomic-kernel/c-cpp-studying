@@ -211,11 +211,7 @@ gcc -O2 -Wall -municode winbash.c -o "$home/.dsh/winbash.exe"
 cat >> "$home"/.dsh/cordis.patch.yml << EOF
 - id: pwsh-sandbox
   config:
-    pwshPath: 'C:\Users\"${USERNAME}"\.dsh\profiles\.dsh\winbash.exe'
-EOF
-
-cat >> "$home"/.dsh/AGENTS.md << EOF
-本harness的 pwsh 工具已直接指向 MSYS2 的 bash，**不再经过 PowerShell**，写命令**一律用 bash 语法**
+    pwshPath: 'C:\Users\${USERNAME}\.dsh\winbash.exe'
 EOF
 
 setx BASH_ENV '~/.bashenv'
