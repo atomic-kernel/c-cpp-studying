@@ -206,12 +206,12 @@ int wmain(int argc, wchar_t **argv)
 
 
 ```bash
-gcc -O2 -Wall -municode winbash.c -o "$home/.dsh/winbash.exe"
+gcc -O2 -Wall -municode ~/winbash.c -o "$home/.dsh/winbash.exe"
 
 cat >> "$home"/.dsh/cordis.patch.yml << EOF
 - id: pwsh-sandbox
   config:
-    pwshPath: 'C:\Users\${USERNAME}\.dsh\winbash.exe'
+    pwshPath: 'C:\\Users\\${USERNAME}\\.dsh\\winbash.exe'
 EOF
 
 setx BASH_ENV '~/.bashenv'
