@@ -38,6 +38,7 @@ if [ -n "$MSYSTEM" ]; then
      dsh_dir="/c/Users/${USER}/AppData/Roaming/npm/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/"
 fi
 
+mkdir -p "$home"/.dsh
 cat > "$home"/.dsh/cordis.patch.yml << EOF
 - id: llm-pi-ai
   name: "@deepseek-ai/dsh-llm-pi-ai"
