@@ -15,7 +15,8 @@ pacman -Syu --noconfirm
 pacman -S --needed --noconfirm mingw-w64-ucrt-x86_64-{git,git-lfs,file,wget,curl,ca-certificates,bzip2,xz,make,diffutils,gdb,ninja,cmake,dtc,7zip,fq,jq,zstd}
 pacman -S --needed --noconfirm \
   autotools make openssh vim nano tar gzip cpio bsdtar patch gdb-multiarch gawk sshpass tmux less zip unzip util-linux openbsd-netcat python python-pip python-zstandard python-lxml python-devel
-pip install python-docx openpyxl xlrd xlsxwriter pandas
+
+pip3 install python-pptx python-docx openpyxl xlrd xlsxwriter pandas --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple
   
 
 cat >> /usr/share/vim/vim92/defaults.vim <<EOF
