@@ -227,7 +227,7 @@ tool-plugin-manager：agent管理插件，web不影响
             name: '@deepseek-ai/dsh-tool-fs'
             config:
               read: false
-              write: false
+              write: true
               readImage: true
               edit: true
               applyPatch: false
