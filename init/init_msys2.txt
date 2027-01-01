@@ -14,14 +14,18 @@ pacman -Syu --noconfirm
 #依赖
 pacman -S --needed --noconfirm mingw-w64-ucrt-x86_64-{git,git-lfs,file,wget,curl,ca-certificates,bzip2,xz,make,diffutils,gdb,ninja,cmake,dtc,7zip,fq,jq,zstd,gcc,clang}
 pacman -S --needed --noconfirm \
-  autotools make openssh vim nano tar gzip cpio bsdtar patch gdb-multiarch gawk sshpass tmux less zip unzip util-linux openbsd-netcat python python-zstandard python-lxml \
-  python-pip gcc python-devel pkgconf ninja meson-python meson cython cmake
+  autotools make openssh vim nano tar gzip cpio bsdtar patch gdb-multiarch gawk sshpass tmux less zip unzip util-linux openbsd-netcat
 
-pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple python-docx openpyxl xlrd xlsxwriter
-export CXXFLAGS="-D_GNU_SOURCE -O3"
-pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation numpy
-pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple versioneer
-pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation pandas
+# py -m pip install -i https://mirrors.huaweicloud.com/repository/pypi/simple python-docx openpyxl xlrd xlsxwriter numpy pandas python-pptx zstandard lxml pip Cython
+
+#python python-zstandard python-lxml \
+#python-pip gcc python-devel pkgconf ninja meson-python meson cython cmake
+
+#pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple python-docx openpyxl xlrd xlsxwriter
+#export CXXFLAGS="-D_GNU_SOURCE -O3"
+#pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation numpy
+#pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple versioneer
+#pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation pandas
 # pptx装不了
   
 
