@@ -10,9 +10,12 @@ echo 'Server = https://mirrors.tuna.tsinghua.edu.cn/msys2/msys/$arch/' >> /etc/p
 echo 'Server = https://mirrors.tuna.tsinghua.edu.cn/msys2/mingw/$repo/' >> /etc/pacman.d/mirrorlist.mingw
 
 # 更新软件包
-pacman -Syu
+pacman -Syu --noconfirm
 #依赖
-pacman -S --needed ucrt64/mingw-w64-ucrt-x86_64-clang ucrt64/mingw-w64-ucrt-x86_64-gcc vim git openssh tar gzip bzip2 xz cpio file wget curl diffutils patch make gdb zip unzip sshpass openbsd-netcat
+pacman -S --needed --noconfirm mingw-w64-ucrt-x86_64-\
+{git,git-lfs,file,wget,curl,ca-certificates,bzip2,xz,make,diffutils,gdb,ninja,cmake,dtc,7zip,python,python-docx,python-openpyxl,python-xlrd,python-xlsxwriter,python-pandas,python-pip,python-zstandard,fq,jq,zstd}
+pacman -S --needed --noconfirm \
+  autotools make openssh vim nano tar gzip cpio bsdtar patch gdb-multiarch gawk sshpass tmux less zip unzip util-linux openbsd-netcat
 
 cat >> /usr/share/vim/vim92/defaults.vim <<EOF
 set mouse-=a
