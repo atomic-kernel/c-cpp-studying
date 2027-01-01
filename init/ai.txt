@@ -230,13 +230,11 @@ tool-plugin-manager：agent管理插件，web不影响
             name: '@deepseek-ai/dsh-tool-jobs'
             config:
               waitTimeoutMs: 120000
-              maxWaitTimeoutMs: 120000
+              maxWaitTimeoutMs: 900000
           - id: tool-cua
             name: '@deepseek-ai/dsh-tool-cua'
             config:
               exposedTool: cua_run_code
-          - id: tool-schedule
-            name: '@deepseek-ai/dsh-tool-schedule'
           - id: skill-filesystem
             name: '@deepseek-ai/dsh-skill-filesystem'
             config:
