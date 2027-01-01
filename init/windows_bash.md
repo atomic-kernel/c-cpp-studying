@@ -212,7 +212,14 @@ int wmain(int argc, wchar_t **argv)
 
 
 ```bash
-gcc -O2 -Wall -municode ~/winbash.c -o "$home/.dsh/winbash.exe"
+home="$HOME"
+dsh_dir="$(realpath "$(dirname "$(type -P dsh)")/../lib/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/")"
+if [[ $(uname) =~ CYGWIN|MINGW|MSYS ]]; then
+     home="/c/Users/${USER}"
+     dsh_dir="/c/Users/${USER}/AppData/Roaming/npm/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/"
+fi
+
+gcc -O2 -Wall -municode ~/winbash.c -o "$home/.dsh/winbash.exe" -static
 
 cat >> "$home"/.dsh/cordis.patch.yml << EOF
 - id: pwsh-sandbox
