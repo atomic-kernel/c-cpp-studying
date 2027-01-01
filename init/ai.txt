@@ -139,7 +139,6 @@ cat > "$home"/.dsh/cordis.patch.yml << EOF
 - id: cua-windows
   name: "@deepseek-ai/dsh-cua-windows"
   config:
-    agentPreset: ptc
     offerSkill: false
     # typeText/paste/scroll 的输入空隙检查：安静时长设为允许的最小值 1 毫秒（删除下面三行即可恢复默认 500 毫秒）
     inputGap:
@@ -226,6 +225,12 @@ tool-plugin-manager：agent管理插件，web不影响
             name: '@deepseek-ai/dsh-tool-bash'
           - id: tool-fs
             name: '@deepseek-ai/dsh-tool-fs'
+            config:
+              read: false
+              write: false
+              readImage: true
+              edit: true
+              applyPatch: false
           - id: tool-jobs
             name: '@deepseek-ai/dsh-tool-jobs'
             config:
