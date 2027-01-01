@@ -13,4 +13,19 @@ F:\xiazai\setup-x86_64.exe -q -B -n -O -s https://mirrors.tuna.tsinghua.edu.cn/s
 
 ```bash
 pip3 install python-docx openpyxl XlsxWriter python-pptx -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation
+
+cat > /etc/vimrc.local << EOF
+let g:skip_defaults_vim = 1
+set mouse-=a
+"set expandtab
+set tabstop=8
+set shiftwidth=8
+set softtabstop=8
+set autoindent
+set smartindent
+set cindent
+set cinoptions+=g0
+set hlsearch
+"set number
+EOF
 ```
