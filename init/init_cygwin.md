@@ -1,0 +1,10 @@
+```powershell
+F:\xiazai\setup-x86_64.exe -q -B -n --no-write-registry -O -s https://mirrors.tuna.tsinghua.edu.cn/sourceware/cygwin/ -R F:\cygwin -l F:\cygwin\setup-cache -P wget,curl,rpm,cpio,ping,bind-utils,make,patch,nano,zip,unzip,sshpass,ninja,autoconf,automake,cmake,git-email,perl-MailTools,perl-Authen-SASL,e2fsprogs,p7zip,screen,python3-xlrd,python3-zstandard,python3-pandas,jq
+
+# 安装下面 pip3 的依赖
+F:\xiazai\setup-x86_64.exe -q -B -n --no-write-registry -O -s https://mirrors.tuna.tsinghua.edu.cn/sourceware/cygwin/ -R F:\cygwin -l F:\cygwin\setup-cache -P python3-pip,python3-lxml,python3-imaging
+```
+
+```bash
+pip3 install python-docx openpyxl XlsxWriter python-pptx -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation
+```
