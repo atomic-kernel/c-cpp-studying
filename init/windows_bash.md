@@ -12,6 +12,7 @@ dsh:
 ```
 export CHERE_INVOKING=1 # 不触发 cd /home/ig
 export MSYSTEM=UCRT64
+# export MSYSTEM=MSYS
 export MSYS2_PATH_TYPE=inherit
 . /etc/profile
 ```
