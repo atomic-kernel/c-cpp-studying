@@ -192,6 +192,7 @@ cat > "$home"/.dsh/AGENTS.md << EOF
 EOF
 
 rm -rf "$dsh_dir"/*/skills/
+rm -f $(find  "$dsh_dir"/ -name "*.md")
 ````
 
 mypreset
