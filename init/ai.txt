@@ -288,5 +288,5 @@ tool-plugin-manager：agent管理插件，web不影响
 ````
 
 
-npm uninstall -g --allow-scripts=pnpm,@deepseek-ai/dsh-subprocess-local,koffi,node-pty,@google/genai,protobufjs,esbuild @deepseek-ai/dsh pnpm tsx typescript
+npm uninstall -g --allow-scripts=pnpm,@deepseek-ai/dsh-subprocess-local,koffi,node-pty,@google/genai,protobufjs,esbuild @deepseek-ai/dsh pnpm tsx typescript ripgrep
 rm -rf ~/.dsh ~/.dsh-tui ~/.dsh-imi
