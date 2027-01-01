@@ -68,7 +68,7 @@ ctx.systemPrompt.section({
 #include <stdlib.h>
 #include <wchar.h>
 
-#define BASH_EXE L"F:\\cygwin\\usr\\bin\\bash.exe"
+#define BASH_EXE L"F:\\cygwin\\bin\\bash.exe"
 
 /* Exactly the string dsh-pwsh-local prepends to every -Command payload
  * (ENCODING_PREAMBLE in dsh-pwsh-local/src/index.ts), including its last space. */
