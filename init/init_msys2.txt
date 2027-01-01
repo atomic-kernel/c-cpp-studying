@@ -12,7 +12,7 @@ echo 'Server = https://mirrors.tuna.tsinghua.edu.cn/msys2/mingw/$repo/' >> /etc/
 # 更新软件包
 pacman -Syu --noconfirm
 #依赖
-pacman -S --needed --noconfirm mingw-w64-ucrt-x86_64-{git,git-lfs,file,wget,curl,ca-certificates,bzip2,xz,make,diffutils,gdb,ninja,cmake,dtc,7zip,fq,jq,zstd}
+pacman -S --needed --noconfirm mingw-w64-ucrt-x86_64-{git,git-lfs,file,wget,curl,ca-certificates,bzip2,xz,make,diffutils,gdb,ninja,cmake,dtc,7zip,fq,jq,zstd,gcc,clang}
 pacman -S --needed --noconfirm \
   autotools make openssh vim nano tar gzip cpio bsdtar patch gdb-multiarch gawk sshpass tmux less zip unzip util-linux openbsd-netcat python python-zstandard python-lxml \
   python-pip gcc python-devel pkgconf ninja meson-python meson cython cmake
