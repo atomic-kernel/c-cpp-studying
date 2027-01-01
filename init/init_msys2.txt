@@ -21,6 +21,7 @@ pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/reposito
 export CXXFLAGS="-D_GNU_SOURCE -O3"
 pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation numpy
 pip3 install --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation pandas
+# pptx装不了
   
 
 cat >> /usr/share/vim/vim92/defaults.vim <<EOF
