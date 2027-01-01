@@ -14,9 +14,10 @@ pacman -Syu --noconfirm
 #依赖
 pacman -S --needed --noconfirm mingw-w64-ucrt-x86_64-{git,git-lfs,file,wget,curl,ca-certificates,bzip2,xz,make,diffutils,gdb,ninja,cmake,dtc,7zip,fq,jq,zstd}
 pacman -S --needed --noconfirm \
-  autotools make openssh vim nano tar gzip cpio bsdtar patch gdb-multiarch gawk sshpass tmux less zip unzip util-linux openbsd-netcat python python-pip python-zstandard python-lxml python-devel
+  autotools make openssh vim nano tar gzip cpio bsdtar patch gdb-multiarch gawk sshpass tmux less zip unzip util-linux openbsd-netcat python python-zstandard python-lxml \
+  python-pip gcc python-devel pkgconf ninja meson-python meson cython cmake
 
-pip3 install python-pptx python-docx openpyxl xlrd xlsxwriter pandas --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple
+pip3 install python-pptx python-docx openpyxl xlrd xlsxwriter pandas --break-system-packages -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation
   
 
 cat >> /usr/share/vim/vim92/defaults.vim <<EOF
