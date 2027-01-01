@@ -222,11 +222,10 @@ fi
 
 gcc -O2 -Wall -municode ~/winbash.c -o "$home/.dsh/winbash.exe" -static
 
-cat >> "$home"/.dsh/cordis.patch.yml << EOF
-- id: pwsh-sandbox
+vim "$home"/.dsh/cordis.patch.yml
+- id: pwsh-sandbox ++
   config:
     pwshPath: 'C:\\Users\\${USERNAME}\\.dsh\\winbash.exe'
-EOF
 
 setx BASH_ENV '~/.bashenv'
 ```
