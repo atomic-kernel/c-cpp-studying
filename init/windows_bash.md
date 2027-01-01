@@ -15,6 +15,12 @@ export MSYSTEM=UCRT64
 export MSYS2_PATH_TYPE=inherit
 . /etc/profile
 ```
+```
+export CHERE_INVOKING=1
+. /etc/profile
+. ~/.bash_profile
+. ~/.bashrc
+```
 AGENTS.md
 ```
 本harness的 shell 工具已直接指向 MSYS2 的 bash，**不再经过 PowerShell**，写命令**一律用 bash 语法**
