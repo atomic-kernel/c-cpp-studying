@@ -162,7 +162,7 @@ cat << EOF | patch "$dsh_dir"/dsh-web-app/presets/standard.patch.yml
              name: '@deepseek-ai/dsh-tool-jobs'
 +            config:
 +              waitTimeoutMs: 120000
-+              maxWaitTimeoutMs: 120000
++              maxWaitTimeoutMs: 900000
            - id: tool-cua
                name: '@deepseek-ai/dsh-tool-cua'
 @@ -75,6 +78,11 @@
