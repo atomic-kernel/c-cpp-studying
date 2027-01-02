@@ -29,4 +29,6 @@ set cinoptions+=g0
 set hlsearch
 "set number
 EOF
+
+/etc/fstab: noacl
 ```
