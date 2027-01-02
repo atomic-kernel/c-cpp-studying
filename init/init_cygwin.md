@@ -30,5 +30,5 @@ set hlsearch
 "set number
 EOF
 
-/etc/fstab: noacl
+sed -i 's/cygdrive binary,posix=0,user/cygdrive binary,posix=0,noacl,user/g' /etc/fstab
 ```
