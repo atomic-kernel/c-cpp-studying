@@ -31,11 +31,12 @@ supportsStrictMode：工具定义里能否带 "strict": true（严格 JSON Schem
 ```
 
 ````bash
-home="$HOME"
-dsh_dir="$(realpath "$(dirname "$(type -P dsh)")/../lib/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/")"
 if [[ $(uname) =~ CYGWIN|MINGW|MSYS ]]; then
-     home="/c/Users/${USER}"
-     dsh_dir="/c/Users/${USER}/AppData/Roaming/npm/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/"
+     home="$(cygpath -u "$USERPROFILE")"
+     dsh_dir="${home}/AppData/Roaming/npm/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/"
+else
+     home="$HOME"
+     dsh_dir="$(realpath "$(dirname "$(type -P dsh)")/../lib/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/")"
 fi
 
 mkdir -p "$home"/.dsh
