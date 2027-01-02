@@ -158,6 +158,9 @@ cat > "$home"/.dsh/cordis.patch.yml << EOF
   config:
     personaPrefix: ''
     includeHarnessIdentity: false
+    includeRuntimeContext: false
+- id: harness-dev-context
+  disabled: true
 EOF
 
 cat << EOF | patch "$dsh_dir"/dsh-web-app/presets/standard.patch.yml
