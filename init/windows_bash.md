@@ -233,8 +233,10 @@ vim "$home"/.dsh/cordis.patch.yml
     pwshPath: 'C:\Users\ig\.dsh\winbash.exe'
 
 cat >> "$home"/.dsh/AGENTS.md <<EOF
-本机的bash工具由cygwin提供（F:\\cygwin），默认PATH中的python是cygwin原生应用，node是windows原生应用，请注意路径格式
+- 本机的bash工具由cygwin提供（F:\\cygwin），默认PATH中的python是cygwin原生应用，node是windows原生应用，请注意路径格式
 EOF
+
+sed -i 's/cygdrive binary,posix=0,user/cygdrive binary,posix=0,noacl,user/g' /etc/fstab
 
 setx BASH_ENV '~/.bashenv'
 ```
