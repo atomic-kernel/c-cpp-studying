@@ -12,7 +12,7 @@ F:\xiazai\setup-x86_64.exe -t -q -n -O -s https://mirrors.tuna.tsinghua.edu.cn/s
 ```
 
 ```bash
-pip3 install python-docx openpyxl XlsxWriter python-pptx -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation
+pip3 install python-docx openpyxl XlsxWriter python-pptx pydicom -i https://mirrors.huaweicloud.com/repository/pypi/simple --no-build-isolation
 
 cat > /etc/vimrc.local << EOF
 source \$VIMRUNTIME/defaults.vim
