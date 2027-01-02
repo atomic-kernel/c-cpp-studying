@@ -154,6 +154,10 @@ cat > "$home"/.dsh/cordis.patch.yml << EOF
   config:
     timeoutMs: 120000
     maxTimeoutMs: 900000
+- id: system-prompt
+  config:
+    personaPrefix: ''
+    includeHarnessIdentity: false
 EOF
 
 cat << EOF | patch "$dsh_dir"/dsh-web-app/presets/standard.patch.yml
