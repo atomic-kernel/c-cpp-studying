@@ -233,7 +233,7 @@ vim "$home"/.dsh/cordis.patch.yml
     pwshPath: 'C:\Users\ig\.dsh\winbash.exe'
 
 cat >> "$home"/.dsh/AGENTS.md <<EOF
-- 本机的bash工具由cygwin提供（F:\\cygwin），默认PATH中的python是cygwin原生应用，node是windows原生应用，请注意路径格式
+- 本harness的bash工具由cygwin提供（F:\\cygwin）：命令用bash语法，但workdir参数（若填）路径用windows格式；默认PATH中的python是cygwin原生应用，nodejs及其软件包是windows原生应用，使用需注意路径格式
 EOF
 
 sed -i 's/cygdrive binary,posix=0,user/cygdrive binary,posix=0,noacl,user/g' /etc/fstab
