@@ -215,15 +215,26 @@ int wmain(int argc, wchar_t **argv)
 
 
 ```bash
+cat > ~/.bashenv << EOF
+export CHERE_INVOKING=1
+. /etc/profile
+. ~/.bash_profile
+. ~/.bashrc
+EOF
+
 home="$(cygpath -u "$USERPROFILE")"
 dsh_dir="${home}/AppData/Roaming/npm/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/"
 
-gcc -O2 -Wall -municode ~/winbash.c -o "$home/.dsh/winbash.exe" -static
+x86_64-w64-mingw32-clang -O2 -Wall -municode ~/winbash.c -o "$home/.dsh/winbash.exe" -static
 
 vim "$home"/.dsh/cordis.patch.yml
 - id: pwsh-sandbox ++
   config:
-    pwshPath: 'C:\\Users\\${USERNAME}\\.dsh\\winbash.exe'
+    pwshPath: 'C:\Users\ig\.dsh\winbash.exe'
+
+cat >> "$home"/.dsh/AGENTS.md <<EOF
+本机的bash工具由cygwin提供（F:\\cygwin），默认PATH中的python是cygwin原生应用，node是windows原生应用，请注意路径格式
+EOF
 
 setx BASH_ENV '~/.bashenv'
 ```
