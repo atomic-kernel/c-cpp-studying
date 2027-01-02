@@ -161,6 +161,10 @@ cat > "$home"/.dsh/cordis.patch.yml << EOF
     includeRuntimeContext: false
 - id: harness-dev-context
   disabled: true
+- id: deliverable-file-references
+  disabled: true        # 纯提示插件，无功能损失
+- id: file-reference-local
+  disabled: true        # 仅当你不用 @ 文件引用
 EOF
 
 cat << EOF | patch "$dsh_dir"/dsh-web-app/presets/standard.patch.yml
